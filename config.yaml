@@ -1,0 +1,16 @@
+# UP主监控配置
+# 每天凌晨1:00检查更新
+
+upmen:
+  - name: "吕在这儿-期权"
+    space_id: "480887472"
+    dynamic_url: "https://space.bilibili.com/480887472/dynamic"
+    last_processed: "BV1mhZ6BiEKj"
+    
+  - name: "Orange期权"
+    space_id: "456185455"
+    dynamic_url: "https://space.bilibili.com/456185455/dynamic"
+    last_processed: "BV1VcNuzGEs1"  # 2026-03-08 已处理
+
+# 输出目录
+output_dir: "/Users/oc/Desktop/B station/转写"
